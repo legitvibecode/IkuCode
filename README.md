@@ -20,15 +20,23 @@ IkuCode will not intentionally collect or transmit editor usage data, project na
 
 A zero-telemetry promise must cover more than a UI setting. Before a release, we must audit inherited upstream code, update services, extension behavior, crash reporting, marketplace integrations, and build configuration. Third-party extensions can make their own network requests; IkuCode must clearly document this boundary.
 
-Read the [Privacy Design](docs/PRIVACY.md) for requirements and the planned verification process.
+Read the [Privacy Design](docs/PRIVACY.md) and [Privacy Audit Checklist](docs/PRIVACY_AUDIT.md).
 
-## Planned customization
+## Project documentation
 
-- Theme and icon-theme support
-- Workbench layout and panel placement
-- Keyboard shortcuts and command customization
-- Fonts, editor appearance, and motion preferences
-- Clear settings for optional network-connected features
+- [Architecture](docs/ARCHITECTURE.md) — proposed technical layers and repository strategy.
+- [Roadmap](docs/ROADMAP.md) — development phases and release gates.
+- [Upstream policy](docs/UPSTREAM.md) — Code - OSS revision, licensing, and update process.
+- [Privacy design](docs/PRIVACY.md) — privacy requirements and network transparency.
+- [Privacy audit checklist](docs/PRIVACY_AUDIT.md) — evidence required before privacy claims.
+- [Contributing](CONTRIBUTING.md) — contribution rules.
+- [Security policy](SECURITY.md) — reporting security and privacy issues.
+
+## Current priorities
+
+1. [Select and pin the Code - OSS upstream revision](https://github.com/legitvibecode/IkuCode/issues/1).
+2. [Audit inherited telemetry and network behavior](https://github.com/legitvibecode/IkuCode/issues/2).
+3. [Define IkuCode identity and customization](https://github.com/legitvibecode/IkuCode/issues/3).
 
 ## Technology direction
 
@@ -38,10 +46,6 @@ Read the [Privacy Design](docs/PRIVACY.md) for requirements and the planned veri
 - Build and release automation: planned
 
 The exact upstream revision, build process, and dependency policy will be documented before publishing binaries.
-
-## Contributing
-
-Contributions, bug reports, and thoughtful feature proposals are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## License
 
