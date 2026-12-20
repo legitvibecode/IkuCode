@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a reproducible problem in IkuCode.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not include passwords, access tokens, private keys, or private project contents."
+  - type: input
+    id: version
+    attributes:
+      label: IkuCode version or commit
+      placeholder: "Not yet released / commit SHA"
+    validations:
+      required: false
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Windows version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Explain what happened and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove personal paths, credentials, and private information.
+    validations:
+      required: false
